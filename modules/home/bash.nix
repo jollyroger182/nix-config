@@ -15,6 +15,7 @@ in
     PYTHONDONTWRITEBYTECODE = 1;
     CEDEV = "$HOME/CEdev";
     NIX_SHELL_PRESERVE_PROMPT = 1;
+    CLAUDE_CODE_CERT_STORE = "bundled,system";
   };
 
   programs.bash = {
