@@ -27,6 +27,7 @@
       "openscad@snapshot"
       "raycast"
       "steamcmd"
+      "ti-connect-ce"
 
       "nikitabobko/tap/aerospace"
     ];
