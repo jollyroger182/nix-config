@@ -36,7 +36,7 @@
 
       persistent-apps = [
         { app = "/System/Applications/Apps.app"; }
-        { app = "/Applications/Zen.app"; }
+        { app = "/Applications/Safari.app"; }
         { app = "/System/Applications/Mail.app"; }
         { app = "/System/Applications/Calendar.app"; }
         { app = "/System/Applications/Reminders.app"; }
