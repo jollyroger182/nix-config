@@ -87,6 +87,7 @@
         specialArgs = specialArgs "orac" "nixosConfigurations";
         modules = [
           ./hosts/orac
+          private.nixosModules.orac
           home-manager.nixosModules.home-manager
         ]
         ++ modules;
