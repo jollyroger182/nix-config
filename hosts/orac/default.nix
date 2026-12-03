@@ -11,6 +11,7 @@
     ../../modules/shared/ssh.nix
     ../../modules/home
 
+    ../../modules/nixos/cloudflared.nix
     ../../modules/nixos/sudo.nix
     ../../modules/nixos/tailscale.nix
     ../../modules/nixos/user.nix
