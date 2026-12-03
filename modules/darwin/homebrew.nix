@@ -21,6 +21,8 @@
       "android-commandlinetools"
       "android-platform-tools"
       "anki"
+      "codex"
+      "cursor"
       "discord"
       "docker-desktop"
       "itch"
