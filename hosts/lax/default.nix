@@ -12,6 +12,7 @@
     ../../modules/shared/ssh.nix
     ../../modules/home
 
+    ../../modules/nixos/private-input.nix
     ../../modules/nixos/sudo.nix
     ../../modules/nixos/tailscale.nix
     ../../modules/nixos/user.nix
