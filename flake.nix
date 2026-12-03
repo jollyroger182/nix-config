@@ -29,6 +29,14 @@
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    disko = {
+      url = "github:nix-community/disko";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    # private repo with per-host modules that shouldn't be public
+    private.url = "git+ssh://git@github.com/jollyroger182/nix-private";
   };
 
   outputs =
@@ -40,6 +48,8 @@
       nix-nvim,
       taut,
       sops-nix,
+      disko,
+      private,
       ...
     }:
     let
@@ -77,6 +87,19 @@
         specialArgs = specialArgs "orac" "nixosConfigurations";
         modules = [
           ./hosts/orac
+          home-manager.nixosModules.home-manager
+        ]
+        ++ modules;
+      };
+
+      # sudo nixos-rebuild switch --flake .#lax
+      # first install: nix run github:nix-community/nixos-anywhere -- --flake .#lax --build-on remote root@<ip>
+      nixosConfigurations.lax = nixpkgs.lib.nixosSystem {
+        specialArgs = specialArgs "lax" "nixosConfigurations";
+        modules = [
+          ./hosts/lax
+          private.nixosModules.lax
+          disko.nixosModules.disko
           home-manager.nixosModules.home-manager
         ]
         ++ modules;

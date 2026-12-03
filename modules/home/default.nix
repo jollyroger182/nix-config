@@ -11,7 +11,10 @@
 }:
 
 let
-  headless = builtins.elem hostName [ "orac" ];
+  headless = builtins.elem hostName [
+    "orac"
+    "lax"
+  ];
 in
 {
   home-manager = {

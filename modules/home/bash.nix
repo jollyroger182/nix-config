@@ -7,6 +7,7 @@ let
     Nico = "1;38;5;213m"; # pink
     mira = "1;38;5;141m"; # purple
     orac = "1;38;5;214m"; # orange
+    lax = "1;38;5;45m"; # sky blue
   };
   userColor = promptColors.${hostName} or "1;38;5;213m";
 in
