@@ -28,6 +28,7 @@
       "itch"
       "openscad@snapshot"
       "raycast"
+      "sfm"
       "steamcmd"
       "ti-connect-ce"
 
