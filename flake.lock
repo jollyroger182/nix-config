@@ -269,11 +269,11 @@
     },
     "private": {
       "locked": {
-        "lastModified": 1796389379,
-        "narHash": "sha256-bR7ScDaxXU+Mra/k6odWu0od4JQXZP7dR9OuH+5mW24=",
+        "lastModified": 1796953078,
+        "narHash": "sha256-nYM9yhRZ2BqomTiFOlTM0lkLEv+jAeKyCPgxfKk/cck=",
         "ref": "refs/heads/main",
-        "rev": "3eb6375ca0e2197a3d15d5ae04b81fd05ab6def7",
-        "revCount": 3,
+        "rev": "7c0677e93c1c9b01e98eb75583059de3532939e7",
+        "revCount": 4,
         "type": "git",
         "url": "ssh://git@github.com/jollyroger182/nix-private"
       },
